@@ -1,0 +1,14 @@
+A delivery driver from Rustan's store is trying to deliver a package to a customer in a large apartment building, but they can't find the right floor - the directions they received are a little confusing. They start on the ground floor (floor 0) and then follow the instructions one character at a time.
+
+An opening parenthesis, "(", means they should go up one floor, and a closing parenthesis, ")", means they should go down one floor.
+
+The apartment building is very tall, and the basement is very deep; they will never find the top or bottom floors.
+
+For example:
+
+"(())" and "()()" both result in floor 0.
+"(((" and "(()(()(" both result in floor 3.
+"))(((((" also results in floor 3.
+"())" and "))(" both result in floor -1 (the first basement level).
+")))" and ")())())" both result in floor -3.
+To what floor do the instructions take the delivery driver?
